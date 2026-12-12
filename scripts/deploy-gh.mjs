@@ -4,6 +4,7 @@ import os from "node:os";
 import path from "node:path";
 
 const PAGES_REPO = "https://github.com/deadlykk2010/deadlykk2010.github.io.git";
+const CUSTOM_DOMAIN = "deadgt2212.runs-on.dev";
 const AUDIO_EXTENSIONS = new Set([".mp3", ".wav", ".ogg", ".m4a", ".flac", ".opus", ".aac", ".webm"]);
 
 const args = process.argv.slice(2);
@@ -42,8 +43,9 @@ function stageBuildOutput() {
     }
   });
 
-  // Prevent GitHub Pages Jekyll processing on built assets.
+  // Prevent GitHub Pages Jekyll processing on built assets and bind custom domain.
   fs.writeFileSync(path.join(stagingDir, ".nojekyll"), "");
+  fs.writeFileSync(path.join(stagingDir, "CNAME"), `${CUSTOM_DOMAIN}\n`);
 }
 
 /**
