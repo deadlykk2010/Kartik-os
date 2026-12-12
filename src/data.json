@@ -1,0 +1,398 @@
+{
+  "name": "Kartik",
+  "handle": "@deadgt2210",
+  "school": "Delhi Kannada Senior Secondary School",
+  "grade": "Class XI • CBSE",
+  "location": "New Delhi, India",
+  "email": "kartik@deadgt2210.dev",
+  "taglineWords": [
+    "Vibecoding",
+    "desktop",
+    "apps,",
+    "tweaking",
+    "Arch",
+    "and",
+    "Hyprland",
+    "dotfiles,",
+    "reading",
+    "light",
+    "novels",
+    "late",
+    "at",
+    "night,",
+    "and",
+    "experimenting",
+    "with",
+    "3D",
+    "CAD."
+  ],
+  "moodWords": [
+    {
+      "word": "GAMER",
+      "sub": "覚醒 • PLAYER ONE"
+    },
+    {
+      "word": "PEACE",
+      "sub": "平和 • ZERO NOISE"
+    },
+    {
+      "word": "SINGLE",
+      "sub": "孤独 • SOLO QUEUE"
+    },
+    {
+      "word": "GRACE",
+      "sub": "優雅 • SHOT ON BLACK"
+    },
+    {
+      "word": "FOCUS",
+      "sub": "集中 • DEEP WORK"
+    },
+    {
+      "word": "STABLE",
+      "sub": "静寂 • SYSTEM NOMINAL"
+    }
+  ],
+  "stackLayers": [
+    {
+      "id": "apps",
+      "layer": "L4",
+      "name": "USERLAND // APPS",
+      "detail": "vibe-music • prism-desktop • epub_reader_app",
+      "accent": "#06B6D4"
+    },
+    {
+      "id": "linux",
+      "layer": "L3",
+      "name": "COMPOSITOR // HYPRLAND",
+      "detail": "Ryoku Arch • Quickshell HUDs • Fish Shell",
+      "accent": "#10B981"
+    },
+    {
+      "id": "cad",
+      "layer": "L2",
+      "name": "CAD // PROJECTION",
+      "detail": "Autodesk Fusion • CollabCAD • First Angle",
+      "accent": "#3B82F6"
+    },
+    {
+      "id": "media",
+      "layer": "L1",
+      "name": "ARCHIVE // WORLDS",
+      "detail": "Mushoku Tensei • Shadow Slave • BOTW • Sims",
+      "accent": "#F59E0B"
+    }
+  ],
+  "modules": [
+    {
+      "id": "linux",
+      "code": "SW_01",
+      "label": "Linux & Ricing",
+      "shortLabel": "LINUX",
+      "accent": "#10B981",
+      "subtitle": "Ryoku & CachyOS Arch, Hyprland Wayland, Quickshell HUDs, Fish",
+      "schematicType": "hyprland",
+      "entries": [
+        {
+          "title": "Ryoku / CachyOS Arch Linux",
+          "stack": "Arch Kernel • Btrfs • Wayland",
+          "status": "DAILY DRIVER",
+          "summary": "Custom tuned Arch environment engineered for zero visual clutter, snappy responsiveness, and clean system telemetry.",
+          "specs": [
+            "Custom CachyOS optimizations",
+            "Pitch black aesthetic discipline",
+            "Fast boot and modular dotfiles"
+          ]
+        },
+        {
+          "title": "Hyprland & Quickshell HUDs",
+          "stack": "Hyprland • Quickshell • QML",
+          "status": "ACTIVE RICE",
+          "summary": "Dynamic tiling Wayland workflow paired with reactive Quickshell overlays for live clock, audio, and system status.",
+          "specs": [
+            "Spring animated window tiling",
+            "Minimalist monochrome HUD panels",
+            "Custom workspace keybindings"
+          ]
+        },
+        {
+          "title": "Fish Shell Workflow",
+          "stack": "Fish Shell • CLI Tooling",
+          "status": "TERMINAL CORE",
+          "summary": "Interactive shell setup with clean completions, modular functions, and instant directory navigation.",
+          "specs": [
+            "Clean non blocking prompt",
+            "Scripted build and dev helpers",
+            "Zero bash clutter"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apps",
+      "code": "SW_02",
+      "label": "Desktop Apps",
+      "shortLabel": "APPS",
+      "accent": "#06B6D4",
+      "subtitle": "Electron, React, Flutter, Discord RPC, and Java OOP utilities",
+      "schematicType": "layers",
+      "entries": [
+        {
+          "title": "vibe-music",
+          "stack": "Electron • React • yt-dlp",
+          "status": "DESKTOP PLAYER",
+          "summary": "Custom desktop music player powered by yt-dlp streaming, time synced lyrics, and a distraction free dark interface.",
+          "specs": [
+            "Seamless yt-dlp audio pipeline",
+            "Time synced lyric scrolling",
+            "Keyboard driven playback control"
+          ]
+        },
+        {
+          "title": "prism-desktop",
+          "stack": "React • Tailwind • Framer Motion",
+          "status": "UI PROTOTYPE",
+          "summary": "Sleek desktop audio interface built around collapsible navigation, crisp artist views, and weighted motion physics.",
+          "specs": [
+            "Fluid shared layout transitions",
+            "Collapsible sidebar architecture",
+            "High contrast dark surface system"
+          ]
+        },
+        {
+          "title": "epub_reader_app",
+          "stack": "Flutter • Discord RPC",
+          "status": "CROSS PLATFORM",
+          "summary": "Clean EPUB book and light novel reader featuring a visual cover shelf, CFI position persistence, and live Discord Rich Presence.",
+          "specs": [
+            "Accurate CFI chapter resume",
+            "Real time Discord status broadcast",
+            "Built for long light novel sessions"
+          ]
+        },
+        {
+          "title": "Java OOP Utilities",
+          "stack": "Java • Object Oriented Design",
+          "status": "SYSTEM LOGIC",
+          "summary": "Structured object oriented tools applying encapsulation, clean class hierarchies, and deterministic data handling.",
+          "specs": [
+            "Modular class architecture",
+            "Class XI Computer Science alignment",
+            "Zero redundant boilerplate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cad",
+      "code": "SW_03",
+      "label": "3D CAD & EG",
+      "shortLabel": "CAD",
+      "accent": "#3B82F6",
+      "subtitle": "Autodesk Fusion & CollabCAD orthographic and sectional drawings",
+      "schematicType": "cad",
+      "entries": [
+        {
+          "title": "Autodesk Fusion",
+          "stack": "Parametric 3D • Assemblies",
+          "status": "CAD STUDIO",
+          "summary": "Parametric solid modeling, sketch constraint solving, and exploded mechanical component visualization.",
+          "specs": [
+            "Timeline driven parametric edits",
+            "Exact geometric tolerances",
+            "Clean wireframe and solid inspection"
+          ]
+        },
+        {
+          "title": "CollabCAD & Engineering Graphics",
+          "stack": "CollabCAD • First Angle Projection",
+          "status": "CLASS XI EG",
+          "summary": "Precision orthographic projections and sectional views drafted strictly under First Angle Projection standards.",
+          "specs": [
+            "Front, Top, and Side views aligned",
+            "Sectional cut planes and hatching",
+            "Dimensioning and projection lines"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media",
+      "code": "SW_04",
+      "label": "Anime, Novels & Sims",
+      "shortLabel": "ARCHIVE",
+      "accent": "#F59E0B",
+      "subtitle": "Mushoku Tensei, Shadow Slave, Solo Leveling, Black Clover, BOTW, My Summer Car",
+      "schematicType": "orbital",
+      "entries": [
+        {
+          "title": "Mushoku Tensei",
+          "stack": "Anime S3 • Light Novel Vol. 15",
+          "status": "LN VOL. 15",
+          "summary": "Followed Rudeus from the anime directly into Light Novel Volume 15 for deep world building and unforgettable turning points.",
+          "specs": [
+            "Complex magic system mechanics",
+            "Multi continent world lore",
+            "Long form character growth"
+          ]
+        },
+        {
+          "title": "Shadow Slave",
+          "stack": "Web Novel • Dark Fantasy",
+          "status": "ACTIVE READ",
+          "summary": "Unforgiving Nightmare Spell trials, Weaver lineage secrets, and tactical combat under constant survival pressure.",
+          "specs": [
+            "Intricate aspect and flaw rules",
+            "Dream Realm exploration",
+            "Rich atmospheric tension"
+          ]
+        },
+        {
+          "title": "Solo Leveling & Black Clover",
+          "stack": "Anime • Manhwa • Shonen",
+          "status": "FAVORITES",
+          "summary": "Relentless progression, anti magic grimoires, and high impact dark fantasy battles.",
+          "specs": [
+            "Shadow Monarch power curve",
+            "Squad synergy and grit",
+            "Crisp visual pacing"
+          ]
+        },
+        {
+          "title": "BOTW (Cemu) & Manual Sims",
+          "stack": "The Legend of Zelda: BOTW • My Summer Car",
+          "status": "SIM & OPEN WORLD",
+          "summary": "Open world exploration across Hyrule on Cemu alongside full manual clutch and engine building in My Summer Car.",
+          "specs": [
+            "Cemu PC performance tuning",
+            "Full manual gearbox and clutch control",
+            "Mechanical assembly from scratch"
+          ]
+        }
+      ]
+    }
+  ],
+  "architects": [
+    {
+      "year": "2026",
+      "id": "ARCH 01",
+      "name": "Promila dhaliya",
+      "role": "Class Teacher & Primary Architect",
+      "subject": "Class XI • Delhi Kannada Senior Secondary School",
+      "note": "Guiding discipline, direction, and daily academic momentum throughout Class XI."
+    },
+    {
+      "year": "2026",
+      "id": "ARCH 02",
+      "name": "Monu",
+      "role": "Computer Science & Systems Mentor",
+      "subject": "Computer Science • Java & Logic",
+      "note": "Building object oriented foundations, structured thinking, and algorithmic clarity."
+    }
+  ],
+  "cohort": [
+    {
+      "roll": "01",
+      "name": "Kartik",
+      "handle": "@deadgt2210",
+      "stream": "CS & EG",
+      "note": "Ryoku Arch • Hyprland • Desktop Apps • CAD"
+    },
+    {
+      "roll": "02",
+      "name": "Student 02",
+      "handle": "slot-02",
+      "stream": "CS & EG",
+      "note": "Edit this student name and note in src/data.json"
+    },
+    {
+      "roll": "03",
+      "name": "Student 03",
+      "handle": "slot-03",
+      "stream": "CS & EG",
+      "note": "Edit this student name and note in src/data.json"
+    },
+    {
+      "roll": "04",
+      "name": "Student 04",
+      "handle": "slot-04",
+      "stream": "Science",
+      "note": "Edit this student name and note in src/data.json"
+    },
+    {
+      "roll": "05",
+      "name": "Student 05",
+      "handle": "slot-05",
+      "stream": "Science",
+      "note": "Edit this student name and note in src/data.json"
+    },
+    {
+      "roll": "06",
+      "name": "Student 06",
+      "handle": "slot-06",
+      "stream": "CS & EG",
+      "note": "Edit this student name and note in src/data.json"
+    },
+    {
+      "roll": "07",
+      "name": "Student 07",
+      "handle": "slot-07",
+      "stream": "Core",
+      "note": "Edit this student name and note in src/data.json"
+    },
+    {
+      "roll": "08",
+      "name": "Student 08",
+      "handle": "slot-08",
+      "stream": "Core",
+      "note": "Edit this student name and note in src/data.json"
+    },
+    {
+      "roll": "09",
+      "name": "Student 09",
+      "handle": "slot-09",
+      "stream": "Science",
+      "note": "Edit this student name and note in src/data.json"
+    },
+    {
+      "roll": "10",
+      "name": "Student 10",
+      "handle": "slot-10",
+      "stream": "CS & EG",
+      "note": "Edit this student name and note in src/data.json"
+    },
+    {
+      "roll": "11",
+      "name": "Student 11",
+      "handle": "slot-11",
+      "stream": "Core",
+      "note": "Edit this student name and note in src/data.json"
+    },
+    {
+      "roll": "12",
+      "name": "Student 12",
+      "handle": "slot-12",
+      "stream": "Science",
+      "note": "Edit this student name and note in src/data.json"
+    }
+  ],
+  "socials": [
+    {
+      "platform": "GitHub",
+      "handle": "@deadgt2210",
+      "url": "https://github.com/deadgt2210",
+      "tag": "SOURCE"
+    },
+    {
+      "platform": "Instagram",
+      "handle": "@kk_2010_2210",
+      "url": "https://www.instagram.com/kk_2010_2210/",
+      "tag": "VISUALS"
+    },
+    {
+      "platform": "Discord",
+      "handle": "deadgt2210",
+      "url": "https://discord.com",
+      "tag": "COMMS"
+    }
+  ]
+}

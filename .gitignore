@@ -1,0 +1,36 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.vercel
+.agents
+
+# Local audio files (kept on disk for local dev & builds, excluded from GitHub)
+music/*.mp3
+music/*.wav
+music/*.ogg
+music/*.m4a
+music/*.flac
+music/*.opus
+music/*.aac
+music/*.webm

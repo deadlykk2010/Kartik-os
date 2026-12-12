@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Space Grotesk", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+:root {
+  --bg-paper: #F4F1EA;
+  --bg-surface: #ECE7DD;
+  --bg-elevated: #FAF8F3;
+  --bg-dark: #131518;
+  --ink: #161615;
+  --ink-secondary: #4D4B46;
+  --ink-muted: #76726A;
+  --accent: #C84B31;
+  --hairline: rgba(22, 22, 21, 0.12);
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-paper);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    scroll-padding-top: 84px;
+    overscroll-behavior-x: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    background-color: var(--bg-paper);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-style: normal;
+    overflow-x: hidden;
+    overscroll-behavior-x: none;
+  }
+
+  h1, h2, h3, h4 {
+    text-wrap: balance;
+    font-style: normal;
+  }
+
+  * {
+    font-style: normal;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
